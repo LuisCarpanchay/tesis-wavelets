@@ -11,7 +11,7 @@ Repositorio complementario de la tesis de grado en **Licenciatura en Matemática
 
 ## Ejecución rápida en línea (sin instalar nada)
 
-Haga clic en el botón azul **«Open in Colab»** arriba (o abra directamente el archivo `Demo_Tesis_Wavelets.ipynb` en Google Colab) y ejecute las celdas en orden. El cuaderno descarga automáticamente los módulos en Python y el banco de imágenes, permitiendo:
+Haga clic en el botón azul **«Open in Colab»** arriba (o abra directamente el archivo `Tesis_Wavelets.ipynb` en Google Colab) y ejecute las celdas en orden. El cuaderno descarga automáticamente los módulos en Python y el banco de imágenes, permitiendo:
 
 1. Verificar la **reconstrucción exacta sin cuantización** y la **anulación de polinomios constantes y lineales** (momentos nulos $p=1$ en Haar y $p=2$ hasta los bordes en Daubechies 2 con precondicionamiento CDV).
 2. Reproducir paso a paso el ejemplo de la **submatriz testigo de $32 \times 32$** del Capítulo 5 (matrices, porcentaje de ceros, pares RLE, entropía de Shannon y código óptimo de Huffman).
