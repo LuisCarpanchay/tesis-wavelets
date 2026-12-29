@@ -1,6 +1,6 @@
 # Teoría de Wavelets y su Aplicación en el Procesamiento de Imágenes
 
-[![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/LuisCarpanchay/tesis-wavelets/blob/main/Demo_Tesis_Wavelets.ipynb)
+[![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/LuisCarpanchay/tesis-wavelets/blob/main/Tesis_Wavelets.ipynb)
 
 Repositorio complementario de la tesis de grado en **Licenciatura en Matemática** (Facultad de Ciencias Exactas, Universidad Nacional de Salta).
 
@@ -24,7 +24,7 @@ Haga clic en el botón azul **«Open in Colab»** arriba (o abra directamente el
 
 ```text
 .
-├── Demo_Tesis_Wavelets.ipynb   # Cuaderno interactivo para Google Colab
+├── Tesis_Wavelets.ipynb   # Cuaderno interactivo para Google Colab
 ├── motor_wavelets.py           # Implementación modular exacta de los Capítulos 5 y 6
 ├── requirements.txt            # Dependencias mínimas (numpy, pillow, matplotlib)
 ├── imagenes/                   # Banco de 9 imágenes de prueba (Tabla 6.1) + foto del Cap. 5
@@ -43,5 +43,5 @@ Haga clic en el botón azul **«Open in Colab»** arriba (o abra directamente el
 
 ```bash
 pip install -r requirements.txt
-jupyter notebook Demo_Tesis_Wavelets.ipynb
+jupyter notebook Tesis_Wavelets.ipynb
 ```
